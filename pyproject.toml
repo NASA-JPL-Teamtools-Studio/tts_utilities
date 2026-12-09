@@ -20,7 +20,8 @@ dependencies = [
   "ipynbname",
   "toml",
   "setuptools_scm",
-  "jupyterlab"
+  "jupyterlab",
+  "setuptools",
 ]
 dynamic = ["version"]
 
